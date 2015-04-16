@@ -1,0 +1,1 @@
+O objetivo deste exercício de programação é motivar o uso das estrutura de dados estudada, pilha e fila, no contexto de uma aplicação real. A aplicação a ser desenvolvida  ́e um avaliador de expressões aritméticas simples.
